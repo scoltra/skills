@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "scoltra",
+  "version": "1.0.0",
+  "description": "Watch websites and scheduled jobs with Scoltra. Ask what is down, since when, and what each location saw.",
+  "author": {
+    "name": "Scoltra",
+    "email": "hello@scoltra.com",
+    "url": "https://scoltra.com"
+  },
+  "homepage": "https://scoltra.com",
+  "repository": "https://github.com/scoltra/skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "monitoring",
+    "uptime",
+    "tls",
+    "dns",
+    "broken-links",
+    "cron"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "scoltra",
+  "displayName": "Scoltra",
+  "version": "1.0.0",
+  "description": "Watch websites and scheduled jobs with Scoltra. Ask what is down, since when, and what each location saw.",
+  "author": {
+    "name": "Scoltra",
+    "email": "hello@scoltra.com",
+    "url": "https://scoltra.com"
+  },
+  "homepage": "https://scoltra.com",
+  "repository": "https://github.com/scoltra/skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "monitoring",
+    "uptime",
+    "tls",
+    "dns",
+    "broken-links",
+    "cron"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://scoltra.com/docs",
+  "supportUrl": "https://scoltra.com/docs",
+  "privacyPolicyUrl": "https://scoltra.com/privacy",
+  "termsOfServiceUrl": "https://scoltra.com/terms"
+}

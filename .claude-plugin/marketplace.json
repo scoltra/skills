@@ -1,0 +1,15 @@
+{
+  "name": "scoltra",
+  "owner": {
+    "name": "Scoltra",
+    "email": "hello@scoltra.com"
+  },
+  "plugins": [
+    {
+      "name": "scoltra",
+      "source": "./",
+      "description": "Watch websites and scheduled jobs with Scoltra. Ask what is down, since when, and what each location saw."
+    }
+  ],
+  "description": "Scoltra's own plugin: website and job monitoring for AI agents."
+}
