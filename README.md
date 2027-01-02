@@ -32,7 +32,19 @@ For Codex, Cursor, VS Code, Gemini CLI and ChatGPT, follow [Set up an AI client]
 
 ## What an agent may do
 
-A connected agent acts as you and can never do more than you can. Every change is in the audit log, and removing a site needs your confirmation. If the agent should only look, connect it at `https://mcp.scoltra.com/mcp/read-only` instead. Scoltra refuses every change there.
+A connected agent acts as you and can never do more than you can. In your Scoltra workspace, its tools can change these things:
+
+- Sites and jobs: add, change, pause, resume and delete them, run a check now, and replace a job's secret address.
+- Domains: claim one and check its DNS record.
+- Incidents: acknowledge them and add notes.
+- Send: email an invitation to a person you name. You can also turn your own alert email on or off.
+- Access: invite and remove members, change their roles, withdraw invitations, create and revoke API keys, and end the connections of other apps.
+- Publish: turn on a public status badge for a job. Anyone with its address can see it.
+- Export: read out everything the workspace holds.
+
+The agent must get your confirmation before it deletes a site or a job, removes a member, revokes an API key or ends a connection. The tools can't pay, buy or change your plan, and they can't change your websites. Every change is in the audit log.
+
+If the agent should only look, connect it at `https://mcp.scoltra.com/mcp/read-only` instead. Scoltra refuses every change there.
 
 ## Limits worth knowing
 

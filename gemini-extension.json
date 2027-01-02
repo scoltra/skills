@@ -1,6 +1,6 @@
 {
   "name": "scoltra",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Watch websites and scheduled jobs with Scoltra. Ask what is down, since when, and what each location saw.",
   "mcpServers": {
     "scoltra": {
